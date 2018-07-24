@@ -160,7 +160,7 @@ It will exist in WebPPL as a list of js objects e.g.
       ```
       kill_webppl()
       kill_webppl(6939)  # passing optional pid(s)
-      ``
+      ```
       
   Also make sure to look at this [list of useful packages.](https://github.com/probmods/webppl/wiki/Useful-packages)
 
