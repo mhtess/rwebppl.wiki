@@ -2,7 +2,7 @@
 
 RWebPPL is an R package providing an interface to [WebPPL](https://github.com/probmods/webppl), a probabilistic programming language. The purpose of this introduction is to provide an overview of basic functionality. See [rwebppl README.md](https://github.com/mhtess/rwebppl) for installation instructions.
 
-  [**Section 1**](#section-1:-rwebppl::webppl()) focuses on the primary interface to the Webppl programming language through `rwebpll::webppl()`.
+  [**Section 1**](#section-1:-rwebppl::webppl()) focuses on the primary interface to the Webppl programming language through `rwebppl::webppl()`.
 
   [**Section 2**](#section-2:-Passing-data-from-r-to-webppl-programs) provides examples of passing data from `R` to your WebPPL program.  
   
