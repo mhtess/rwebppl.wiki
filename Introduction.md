@@ -2,7 +2,7 @@
 
 RWebPPL is an R package providing an interface to [WebPPL](https://github.com/probmods/webppl), a probabilistic programming language. The purpose of this introduction is to provide an overview of basic functionality. See [rwebppl README.md](https://github.com/mhtess/rwebppl) for installation instructions.
 
-  [**Section 1**](#section-1:-rwebppl::webppl()) `rwebppl::webppl()` focuses on the webppl function interface to the Webppl programming language.
+  [**Section 1**](#section-1:-rwebppl::webppl()) focuses on the primary interface to the Webppl programming language through `rwebpll::webppl()`.
 
   [**Section 2**](#section-2:-Passing-data-from-r-to-webppl-programs) provides examples of passing data from `R` to your WebPPL program.  
   
@@ -14,15 +14,20 @@ The `rwebppl::webppl()` function is the primary interface with the WebPPl progra
 
 
 ### Basic `webppl()` ingredients
-  * A **model** written in the probabilistic programming language [webppl](http://webppl.org/) instantiated as an string or in an external file with `.wppl` extension.
+  * A **model** written in the probabilistic programming language [webppl](http://webppl.org/) instantiated as a string or in an external file with `.wppl` extension.
   * [Optional] A **data** object, typically a [data.frame](http://adv-r.had.co.nz/Data-structures.html#data-frames) in `R`.
-  * [Optional] Inference parameters. See `Full webppl function argument list`.
+  * [Optional] Inference parameters. (See the `Full webppl function argument list` section for more detail.)
+  
+Example calls:
  ```
 webppl(model)                             # Pass model object only (see `Running a simple model`).
 webppl(model, data_var=my_data, data=df)  # Pass model object and data (see `Passing data from R to WebPPL`).
 ```
 
 ### Running a simple model
+
+Example: we instantiate a webppl model in the `my_model` variable. This is passed to 
+`webppl()`.
 ```
 my_model <- "
   var model = function () {
